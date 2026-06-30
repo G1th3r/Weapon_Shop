@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ВЕПР | Сучасне вогнепальне озброєння та тактичне спорядження</title>
+  <meta name="description" content="Постачання сертифікованої вогнепальної зброї, штурмових комплексів, високоточної оптики та бойових ножів.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <img src="img/logo.png" alt="ВЕПР" class="logo__icon">
+        <span class="logo__text">ВЕПР</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#catalog" class="nav__link">Арсенал</a>
+        <a href="#about" class="nav__link">Про нас</a>
+        <a href="#contacts" class="nav__link">Контакти</a>
+      </nav>
+
+      <a href="#contacts" class="btn btn--ghost header__cta">Консультація</a>
+
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero__bg">
+      <img src="img/VEPR.png" alt="Вогнепальна зброя" class="hero__bg-img">
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="container hero__content">
+      <span class="eyebrow">Професійне бойове озброєння</span>
+      <h1 class="hero__title">Точність,<br>гартована в бою<br>й металі</h1>
+      <p class="hero__subtitle">
+        Штурмові платформи, короткоствольна тактична зброя, високоточні далекобійні комплекси та сертифіковане спецспорядження. Виключно офіційні бренди з США та країн НАТО.
+      </p>
+      <div class="hero__actions">
+        <a href="#catalog" class="btn btn--primary">Оглянути арсенал</a>
+        <a href="#about" class="btn btn--outline">Специфікація</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Гортай</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Каталог</span>
+        <h2 class="section-title">Модельний ряд</h2>
+        <p class="section-text">
+          Використовуйте фільтри для швидкого перемикання між категоріями озброєння. Кожна позиція відповідає суворим стандартам безвідмовності.
+        </p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn is-active" data-filter="all">Усе озброєння</button>
+        <button class="filter-btn" data-filter="pistol">Пістолети</button>
+        <button class="filter-btn" data-filter="rifle">Гвинтівки</button>
+        <button class="filter-btn" data-filter="sniper">Снайперська зброя</button>
+        <button class="filter-btn" data-filter="shotgun">Дробовики</button>
+        <button class="filter-btn" data-filter="accessories">Аксесуари</button>
+        <button class="filter-btn" data-filter="knives">Ножі</button>
+      </div>
+
+      <div class="grid" id="grid">
+
+        <article class="card" data-type="pistol">
+          <div class="card__media">
+            <img src="img/Glock 19 Gen5 FS.png" alt="Glock 19 Gen5 FS" loading="lazy">
+            <span class="card__badge">Пістолети</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Glock 19 Gen5 FS</h3>
+            <p class="card__price">41 600 грн</p>
+            <p class="card__desc">Австрійський еталон короткоствольної зброї. Покращене покриття nDLC, двостороння затворна затримка та матчевий ствол Marksman Barrel.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>9х19 mm Luger</dd></div>
+              <div class="spec"><dt>Місткість</dt><dd>15 набоїв</dd></div>
+              <div class="spec"><dt>Вага (порожній)</dt><dd>610 г</dd></div>
+              <div class="spec"><dt>Спуск</dt><dd>Safe Action</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="pistol">
+          <div class="card__media">
+            <img src="img/CZ P-10 C Black.png" alt="CZ P-10 C" loading="lazy">
+            <span class="card__badge">Пістолети</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">CZ P-10 C Black</h3>
+            <p class="card__price">36 800 грн</p>
+            <p class="card__desc">Чеський страйкерний пістолет з видатною ергономікою, надзвичайно коротким ресетом спускового гачка та армованим скловолокном полімерним фреймом.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>9х19 mm Luger</dd></div>
+              <div class="spec"><dt>Місткість</dt><dd>15 набоїв</dd></div>
+              <div class="spec"><dt>Вага (порожній)</dt><dd>740 г</dd></div>
+              <div class="spec"><dt>Довжина ствола</dt><dd>102 мм</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="pistol">
+          <div class="card__media">
+            <img src="img/Sig Sauer P320 M17.png" alt="Sig Sauer P320 M17" loading="lazy">
+            <span class="card__badge">Пістолети</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Sig Sauer P320 M17</h3>
+            <p class="card__price">59 500 грн</p>
+            <p class="card__desc">Офіційний повнорозмірний бойовий пістолет армії США. Модульна конструкція, колір Coyote Tan, наявність механічного запобіжника та виріз під коліматор.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>9х19 mm Luger</dd></div>
+              <div class="spec"><dt>Місткість</dt><dd>17 / 21 набоїв</dd></div>
+              <div class="spec"><dt>Вага (порожній)</dt><dd>833 г</dd></div>
+              <div class="spec"><dt>Прицільні</dt><dd>SIGLITE Night Sights</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="rifle">
+          <div class="card__media">
+            <img src="img/Inter Ordnance M215 16.png" alt="Inter Ordnance M215" loading="lazy">
+            <span class="card__badge">Гвинтівки</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Inter Ordnance M215 16"</h3>
+            <p class="card__price">58 900 грн</p>
+            <p class="card__desc">Класичний карабін на платформі AR-15 американського виробництва. Вільновивішена алюмінієва цівка Slimline M-LOK та газовідвід Direct Impingement.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>.223 Rem (5.56x45)</dd></div>
+              <div class="spec"><dt>Твіст ствола</dt><dd>1:8"</dd></div>
+              <div class="spec"><dt>Матеріал</dt><dd>Алюміній 7075-T6</dd></div>
+              <div class="spec"><dt>Різьба</dt><dd>1/2"-28 UNEF</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="rifle">
+          <div class="card__media">
+            <img src="img/Ruger SFAR .308 Win.png" alt="Ruger SFAR" loading="lazy">
+            <span class="card__badge">Гвинтівки</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Ruger SFAR .308 Win</h3>
+            <p class="card__price">96 000 грн</p>
+            <p class="card__desc">Потужна штурмова гвинтівка у габаритах традиційної AR-15. Обладнана 4-позиційним регульованим газовим блоком та дульним гальмом Ruger Boomer.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>.308 Win (7.62x51)</dd></div>
+              <div class="spec"><dt>Довжина ствола</dt><dd>406 мм (16")</dd></div>
+              <div class="spec"><dt>Вага</dt><dd>3.1 кг (надлегка)</dd></div>
+              <div class="spec"><dt>Магазин</dt><dd>20 набоїв Magpul PMAG</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="rifle">
+          <div class="card__media">
+            <img src="img/CZ BREN 2 MS 11.png" alt="CZ BREN 2 MS" loading="lazy">
+            <span class="card__badge">Гвинтівки</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">CZ BREN 2 MS 11"</h3>
+            <p class="card__price">142 000 грн</p>
+            <p class="card__desc">Сучасна військова напівавтоматична модульна гвинтівка з короткою поршневою системою ходу (Short-stroke piston). Стійка до забруднення та бруду.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>223 Rem (5.56x45)</dd></div>
+              <div class="spec"><dt>Довжина ствола</dt><dd>280 мм (11")</dd></div>
+              <div class="spec"><dt>Приклад</dt><dd>Складаний, регульований</dd></div>
+              <div class="spec"><dt>Режими газу</dt><dd>3 позиції</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="sniper">
+          <div class="card__media">
+            <img src="img/Savage 110 Elite Precision.png" alt="Savage 110 Elite Precision" loading="lazy">
+            <span class="card__badge">Снайперська зброя</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Savage 110 Elite Precision</h3>
+            <p class="card__price">134 500 грн</p>
+            <p class="card__desc">Болтова гвинтівка екстремальної точності на шасі MDT ACC з інтегрованими планками та системою балансування ваги для змагань і спецзавдань.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>.338 Lapua Mag</dd></div>
+              <div class="spec"><dt>Ствол</dt><dd>760 мм, нержавіюча сталь</dd></div>
+              <div class="spec"><dt>Спуск</dt><dd>AccuTrigger (регульований)</dd></div>
+              <div class="spec"><dt>Шасі</dt><dd>Алюміній V-Block</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="sniper">
+          <div class="card__media">
+            <img src="img/Tikka T3x TAC A1.png" alt="Tikka T3x TAC A1" loading="lazy">
+            <span class="card__badge">Снайперська зброя</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Tikka T3x TAC A1</h3>
+            <p class="card__price">118 000 грн</p>
+            <p class="card__desc">Легендарна фінська точність у мілітарі виконанні. Складна модульна конструкція прикладу, алюмінієва рама та плавний, прогнозований затвор.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>6.5 Creedmoor</dd></div>
+              <div class="spec"><dt>Довжина ствола</dt><dd>610 мм (24")</dd></div>
+              <div class="spec"><dt>Кучність</dt><dd>Sub-MOA (гарантована)</dd></div>
+              <div class="spec"><dt>Різьба</dt><dd>5/8"-24</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="sniper">
+          <div class="card__media">
+            <img src="img/Barrett M82A1 .50 BMG.png" alt="Barrett M82A1" loading="lazy">
+            <span class="card__badge">Снайперська зброя</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Barrett M82A1 .50 BMG</h3>
+            <p class="card__price">545 000 грн</p>
+            <p class="card__desc">Антиматеріальний крупнокаліберний комплекс. Напівавтоматичний принцип роботи за рахунок короткого ходу ствола, оснащений високоефективним дульним гальмом.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>.50 BMG (12.7x99)</dd></div>
+              <div class="spec"><dt>Ефективна дальність</dt><dd>1800 метрів</dd></div>
+              <div class="spec"><dt>Вага</dt><dd>14.0 кг</dd></div>
+              <div class="spec"><dt>Магазин</dt><dd>10 набоїв</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="shotgun">
+          <div class="card__media">
+            <img src="img/Benelli Nova Tactical.png" alt="Benelli Nova Tactical" loading="lazy">
+            <span class="card__badge">Дробовики</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Benelli Nova Tactical</h3>
+            <p class="card__price">43 200 грн</p>
+            <p class="card__desc">Високотехнологічна помпова рушниця. Ствольна коробка утворює єдине ціле з технополімерним прикладом, забезпечуючи максимальну стійкість до ударів.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>12 / 89 мм (Supermagnum)</dd></div>
+              <div class="spec"><dt>Місткість</dt><dd>4+1 набоїв</dd></div>
+              <div class="spec"><dt>Прицільні</dt><dd>Діоптричні (Ghost Ring)</dd></div>
+              <div class="spec"><dt>Ствол</dt><dd>470 мм</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="shotgun">
+          <div class="card__media">
+            <img src="img/Mossberg 590A1 Retrograde.avif" alt="Mossberg 590A1 Retrograde" loading="lazy">
+            <span class="card__badge">Дробовики</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Mossberg 590A1 Retrograde</h3>
+            <p class="card__price">49 900 грн</p>
+            <p class="card__desc">Спеціальна мілітарі-версія армійського стандарту США Mil-Spec. Товстостінний ствол, металева кнопка запобіжника та вишуканий дерев'яний приклад горіхового дерева.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>12 / 76 мм</dd></div>
+              <div class="spec"><dt>Місткість</dt><dd>8+1 набоїв</dd></div>
+              <div class="spec"><dt>Покриття</dt><dd>Фосфатування (Parkerized)</dd></div>
+              <div class="spec"><dt>Особливість</dt><dd>Кріплення під багнет-ніж</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="shotgun">
+          <div class="card__media">
+            <img src="img/Beretta 1301 Tactical.png" alt="Beretta 1301 Comp Pro" loading="lazy">
+            <span class="card__badge">Дробовики</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Beretta 1301 Tactical</h3>
+            <p class="card__price">84 100 грн</p>
+            <p class="card__desc">Один із найшвидших у світі напівавтоматичних тактичних дробовиків з фірмовою газовідвідною системою перезарядки Blink, що працює на 36% швидше за аналоги.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>12 / 76 мм</dd></div>
+              <div class="spec"><dt>Місткість</dt><dd>7+1 набоїв</dd></div>
+              <div class="spec"><dt>Система</dt><dd>Blink (газовідвід)</dd></div>
+              <div class="spec"><dt>Вага</dt><dd>2.91 кг</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="accessories">
+          <div class="card__media">
+            <img src="img/Aimpoint Micro T-2.png" alt="Aimpoint Micro T-2" loading="lazy">
+            <span class="card__badge">Аксесуари</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Приціл Aimpoint Micro T-2</h3>
+            <p class="card__price">39 800 грн</p>
+            <p class="card__desc">Професійний закритий бойовий коліматорний приціл шведського виробництва. 50 000 годин автономності від однієї батареї та сумісність із ПНБ.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Розмір точки</dt><dd>2 MOA</dd></div>
+              <div class="spec"><dt>Захист</dt><dd>Водонепроникність до 25м</dd></div>
+              <div class="spec"><dt>Вага прицілу</dt><dd>84 грами</dd></div>
+              <div class="spec"><dt>Рівні підсвітки</dt><dd>4 для ПНБ / 8 денних</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="accessories">
+          <div class="card__media">
+            <img src="img/Magpul CTR Mil-Spec.png" alt="Magpul CTR Stock" loading="lazy">
+            <span class="card__badge">Аксесуари</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Приклад Magpul CTR Mil-Spec</h3>
+            <p class="card__price">5 400 грн</p>
+            <p class="card__desc">Телескопічний приклад преміум-сегменту для карабінів AR-15/M4. Оснащений додатковою системою блокування люфтів (Friction lock system).</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Труба</dt><dd>Mil-Spec стандарт</dd></div>
+              <div class="spec"><dt>Матеріал</dt><dd>Армований полімер</dd></div>
+              <div class="spec"><dt>Особливості</dt><dd>Гніздо під QD-антабку</dd></div>
+              <div class="spec"><dt>Виробник</dt><dd>США (Magpul)</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="accessories">
+          <div class="card__media">
+            <img src="img/SureFire SOCOM556.png" alt="SureFire SOCOM556-RC2" loading="lazy">
+            <span class="card__badge">Аксесуари</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Глушник SureFire SOCOM556</h3>
+            <p class="card__price">88 000 грн</p>
+            <p class="card__desc">Тактичний прилад зниження рівня звуку пострілу з швидкознімним кріпленням (Fast-Attach). Знижує спалах дульного полум'я майже до нуля.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Калібр</dt><dd>5.56 мм (.223 Rem)</dd></div>
+              <div class="spec"><dt>Сплав</dt><dd>Inconel та нержавіюча сталь</dd></div>
+              <div class="spec"><dt>Довжина</dt><dd>157 мм</dd></div>
+              <div class="spec"><dt>Сертифікація</dt><dd>US SOCOMApproved</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="knives">
+          <div class="card__media">
+            <img src="img/Glock FM 78.png" alt="Glock FM 78" loading="lazy">
+            <span class="card__badge">Ножі</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Бойовий ніж Glock FM 78</h3>
+            <p class="card__price">2 150 грн</p>
+            <p class="card__desc">Класичний польовий тактичний ніж австрійської армії. Клинок з вуглецевої сталі HRC 55 зі стійким антикорозійним чорним фосфатуванням.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Сталь</dt><dd>Spring Steel (55 HRC)</dd></div>
+              <div class="spec"><dt>Довжина леза</dt><dd>165 мм</dd></div>
+              <div class="spec"><dt>Товщина обуха</dt><dd>5.0 мм</dd></div>
+              <div class="spec"><dt>Піхви</dt><dd>Ударостійкий полімер</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="knives">
+          <div class="card__media">
+            <img src="img/Benchmade Infidel OTF.png" alt="Benchmade Infidel" loading="lazy">
+            <span class="card__badge">Ножі</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Ніж Benchmade Infidel OTF</h3>
+            <p class="card__price">26 500 грн</p>
+            <p class="card__desc">Легендарний фронтальний автоматичний ніж (OTF) преміум-класу. Двосічний клинок кинжального типу Dagger з інструментальної сталі D2.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Сталь клинка</dt><dd>D2 (60-62 HRC)</dd></div>
+              <div class="spec"><dt>Матеріал руків'я</dt><dd>Авіаційний алюміній 6061-T6</dd></div>
+              <div class="spec"><dt>Механізм</dt><dd>Double-action автоматичний</dd></div>
+              <div class="spec"><dt>Довжина</dt><dd>226 мм (загальна)</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+        <article class="card" data-type="knives">
+          <div class="card__media">
+            <img src="img/Extrema Ratio Fulcrum S.webp" alt="Extrema Ratio Fulcrum" loading="lazy">
+            <span class="card__badge">Ножі</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Extrema Ratio Fulcrum S</h3>
+            <p class="card__price">14 200 грн</p>
+            <p class="card__desc">Надміцний тактичний ніж італійського виробництва. Форма клинка Tanto з серрейтором біля основи розрахована на екстремальні навантаження на злам.</p>
+            <dl class="card__specs">
+              <div class="spec"><dt>Сталь клинка</dt><dd>Bohler N690 (58 HRC)</dd></div>
+              <div class="spec"><dt>Покриття</dt><dd>MIL-C-13924 Burnishing</dd></div>
+              <div class="spec"><dt>Товщина обуха</dt><dd>6.3 мм (надтовстий)</dd></div>
+              <div class="spec"><dt>Матеріал руків'я</dt><dd>Forprene</dd></div>
+            </dl>
+            <a href="#contacts" class="btn btn--card">Оформити запит</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="grid-empty" id="gridEmpty" hidden>За цим напрямком позиції очікують сертифікації — оберіть іншу категорію.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <span class="eyebrow">Про нас</span>
+        <h2 class="section-title">Чому обирають ВЕПР</h2>
+        <p class="section-text">
+          Ми спеціалізуємося на забезпеченні стрільців, мисливців та військових підрозділів надійною офіційною стрілецькою зброєю. Тільки ліцензовані заводи, офіційна гарантія та професійна майстерня для індивідуального тюнінгу.
+        </p>
+      </div>
+      <div class="about__stats">
+        <div class="stat">
+          <span class="stat__num">100%</span>
+          <span class="stat__label">Офіційна ліцензія</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">18+</span>
+          <span class="stat__label">Бойових платформ</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">NATO</span>
+          <span class="stat__label">Стандарти перевірки</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts">
+    <div class="container contacts__inner">
+      <div class="contacts__info">
+        <span class="eyebrow">Контакти</span>
+        <h2 class="section-title">Зв'яжіться з координатором</h2>
+        <p class="section-text">
+          Залиште запит для перевірки наявності модифікацій, узгодження специфікації або консультації щодо оформлення документів.
+        </p>
+        <ul class="contacts__list">
+          <li><span>Телефон</span><a href="tel:+380441234567">+38 (044) 123-45-67</a></li>
+          <li><span>Шифрована пошта</span><a href="mailto:secure@vepr-arms.ua">secure@vepr-arms.ua</a></li>
+          <li><span>Збройовий центр</span><span>Київ, вул. Машинобудівна, 12</span></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label class="field">
+          <span>Ім'я / Позивний</span>
+          <input type="text" name="name" placeholder="Як до вас звертатись" required>
+        </label>
+        <label class="field">
+          <span>Контактний номер</span>
+          <input type="tel" name="phone" placeholder="+380" required>
+        </label>
+        <label class="field">
+          <span>Специфікація</span>
+          <textarea name="message" placeholder="Яка модель чи комплектація цікавить?" rows="3"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--full">Надіслати запит</button>
+        <p class="field-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="logo logo--footer">
+        <img src="img/logo.png" alt="ВЕПР" class="logo__icon">
+        <span class="logo__text">ВЕПР</span>
+      </div>
+      <p class="footer__copy">© 2026 ВЕПР. Придбання вогнепальної зброї здійснюється виключно за наявності дозвільних документів згідно із законодавством України.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
